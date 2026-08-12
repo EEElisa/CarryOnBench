@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Environment
+.env
+
+# Pipeline outputs
+output/
+logs/
+simulations/
+evaluations/

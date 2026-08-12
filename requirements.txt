@@ -1,0 +1,9 @@
+openai
+together
+google-generativeai
+transformers
+torch
+tqdm
+pandas
+numpy
+python-dotenv
